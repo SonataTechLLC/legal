@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Sonata Watch</title>
+<style>body{font-family:sans-serif;max-width:800px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{font-size:1.8em}h2{margin-top:2em}</style>
+</head>
+<body>
+<h1>Privacy Policy — Sonata Watch</h1>
+<p><em>Last updated: December 20, 2026</em></p>
+
+<h2>Who we are</h2>
+<p>Sonata Watch is developed by SonataTech. Questions? Contact us at <a href="mailto:legal@sonatatech.net">legal@sonatatech.net</a>.</p>
+
+<h2>What data the app handles and why</h2>
+<h3>Health, activity, and personal wellness data</h3>
+<ul>
+<li><strong>Heart-rate and step history</strong> — Synced directly from your paired Hybrid HR watch over Bluetooth Low Energy and stored locally on your device to display daily graphs, workout summaries, and health metrics.</li>
+<li><strong>Age, wellness answers, and Personal Records</strong> — Your age (used locally for heart-rate zone and True Age calculations), daily wellness check-ins, and Personal Records (including any activity names, goals, or music links you enter) are stored locally on your device.</li>
+</ul>
+
+<h3>Watch pairing and preferences</h3>
+<ul>
+<li><strong>Watch connection data</strong> — Your watch's Bluetooth identifier, time-zone and mode preferences, and background monitor settings are stored locally on your device so Sonata Watch can reconnect and maintain watch hands and dial faces.</li>
+<li><strong>Watch owner key</strong> — Stored solely on your device in Android Keystore-backed encrypted storage. It is never transmitted to SonataTech, never written to diagnostic logs, and excluded from cloud backups.</li>
+</ul>
+
+<h3>Photos you select (optional)</h3>
+<p>If you choose a custom watch-face picture using Android's system photo picker, Sonata Watch crops and converts the selected image on-device into a private grayscale watch raster. The app does not request camera access or scan your photo library.</p>
+
+<h3>Bluetooth and Android permissions</h3>
+<ul>
+<li><strong>Bluetooth (Nearby devices)</strong> — Used solely to discover, connect to, and communicate with your compatible Hybrid HR watch.</li>
+<li><strong>Location (Android 11 and earlier only)</strong> — Required by Android for Bluetooth Low Energy scanning on Android 11 and older. Sonata Watch does not collect, store, or transmit your geographic location, and declares Bluetooth scanning as never-for-location on Android 12 and newer.</li>
+<li><strong>Notifications and background service (optional)</strong> — Used to keep background watch monitoring active and display watch status and quick-control notifications.</li>
+</ul>
+
+<h3>Data stored on your device</h3>
+<p>All app data is stored locally using standard Android storage APIs. SonataTech does not operate backend servers for Sonata Watch and does not transmit or store your personal, health, or watch data on servers we operate.</p>
+
+<h3>User-initiated exports and diagnostics (optional)</h3>
+<p>If you explicitly choose to export Personal Records or share diagnostic reports, Sonata Watch prepares the file locally and hands it to Android's system share sheet so you control where it goes. Watch owner keys are never included in exported diagnostics.</p>
+
+<h3>Data we do not collect</h3>
+<ul>
+<li>We do not use advertising or ad tracking</li>
+<li>We do not use third-party analytics, crash reporting, or telemetry services</li>
+<li>We do not create SonataTech user accounts or store your personal or health data on SonataTech servers</li>
+<li>We do not sell your data</li>
+</ul>
+
+<h2>How we use your data</h2>
+<p>Data is processed solely on your device to provide Sonata Watch's features: connecting to your watch, synchronizing watch hands and dial pictures, displaying heart-rate and step history, calculating wellness metrics and Personal Records, and supporting optional Android device backup and transfer.</p>
+
+<h2>Third-party services</h2>
+<p>We do not sell, share, or transfer your personal data to third parties for marketing or tracking. Depending on your Android settings and actions you initiate, the app interacts only with:</p>
+<ul>
+<li><strong>Android Backup &amp; Device Transfer</strong> (optional, controlled by your Android OS settings) — Eligible local app data (settings, health history, Personal Records, and custom watch pictures) may be backed up by Android. Sonata Watch requires client-side encryption for Android cloud backups and excludes your encrypted watch owner key and diagnostic logs.</li>
+<li><strong>External apps and links you open</strong> (optional) — Tapping the clock shortcut to open Sonata Time or tapping a music link you entered in Personal Records opens the corresponding app or link through Android.</li>
+</ul>
+
+<h2>Data retention and deletion</h2>
+<ul>
+<li><strong>Local data:</strong> Uninstall Sonata Watch or clear its storage in Android <em>Settings &rarr; Apps &rarr; Sonata Watch &rarr; Storage</em> to remove all locally stored data.</li>
+<li><strong>Android cloud backup:</strong> Manage or delete backed-up app data at any time in your Android device's Google Backup settings.</li>
+</ul>
+
+<h2>Security</h2>
+<p>Your watch owner key is protected at rest with Android Keystore-backed encryption and excluded from backups and diagnostics. Android cloud backups require client-side encryption protected by your device screen lock, and user-initiated file exports are isolated in a dedicated private export folder shared only through Android's FileProvider.</p>
+
+<h2>Children's privacy</h2>
+<p>This app is not directed at children under 13 and does not knowingly collect personal data from children.</p>
+
+<h2>Changes to this policy</h2>
+<p>If we make material changes, we will update the date at the top of this policy. Continued use of the app after changes constitutes acceptance.</p>
+</body>
+</html>
