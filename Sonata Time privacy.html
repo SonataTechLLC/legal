@@ -8,45 +8,54 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p><em>Last updated: December 19, 2026</em></p>
+<p><em>Last updated: December 28, 2026</em></p>
 
 <h2>Who we are</h2>
 <p>Sonata Time is developed by SonataTech. Questions? Contact us at <a href="mailto:legal@sonatatech.net">legal@sonatatech.net</a>.</p>
 
 <h2>What data we collect and why</h2>
-<h3>Data you provide</h3>
-<ul>
-<li><strong>Google account information (optional)</strong> — When you sign in with Google to enable Drive sync, we receive your Google account email address and basic profile info solely to identify your sync account and store encrypted backups in your Google Drive app-data folder. We do not store this information on SonataTech servers.</li>
-<li><strong>App settings, alarms, and calendar data</strong> — Alarms, timers, calendar events, notes, color themes, time zone preferences, and other in-app settings are stored locally on your device and, if you enable Drive sync, in an encrypted file in your personal Google Drive hidden app-data folder.</li>
-</ul>
+<h3>Google account information (optional)</h3>
+<p>When you sign in with Google to enable Drive sync, the app receives your Google account email address and basic profile info solely to identify your sync account and store backups in your Google Drive app-data folder. We do not store this information on SonataTech servers.</p>
+
+<h3>App settings, alarms, and calendar data</h3>
+<p>Alarms, timers, calendar events, notes, color themes, time zone preferences, and other in-app settings are stored locally on your device using standard Android or browser storage.</p>
 
 <h3>Approximate location (optional)</h3>
-<p>If you grant location permission or choose automatic location, Sonata Time uses your approximate location on-device to suggest your nearest city and time zone, and sends approximate coordinates only when fetching local weather, air quality, sunrise/sunset times, and weather alerts. Location data is never stored on SonataTech servers, never tied to your identity, and never used for advertising or tracking. You can use the app without granting location permission by selecting a city or time zone manually.</p>
+<p>If you grant location permission or choose automatic location, Sonata Time uses your approximate location to suggest your nearest city and time zone, look up the location name, and fetch weather, air quality, sunrise/sunset times, and weather alerts. You can instead select a city or time zone manually. Location is never used for advertising or tracking.</p>
 
-<h3>Data stored on your device</h3>
-<p>All app data is stored locally using standard Android or browser storage APIs. SonataTech does not transmit or store your personal data on servers we operate.</p>
+<h3>Support emails (optional)</h3>
+<p>If you contact us, we receive your email address, your message, and any attachments. In the Android app, the Contact button pre-fills your app version, phone model, and Android version, which you can edit or remove before sending. We use this only to respond and troubleshoot.</p>
 
-<h3>Data stored in your Google Drive</h3>
-<p>If you enable Google Drive sync, Sonata Time stores backup data in your own Google Drive hidden app-data folder (using the <code>drive.appdata</code> scope). Your settings, alarms, events, notes, and preferences are encrypted on your device with AES-256-GCM (with keys derived using Argon2id) before upload. SonataTech cannot read or access your backups.</p>
+<h3>Microphone and media controls (optional)</h3>
+<p>The tuner uses your microphone to detect pitch on your device. Audio is not sent to us. If you grant notification access for media controls, it is used on your device only to control media playback.</p>
 
-<h3>Data we do not collect</h3>
+<h2>Our servers</h2>
+<p>The web version sends some requests, such as weather, city search, location name, and time checks, through SonataTech's server, which passes them to the services listed below. This can include approximate coordinates or city search text, and results may be held briefly in temporary memory. Our server may process your IP address to limit abuse, and our hosting provider may keep technical logs. The Android app generally contacts these services directly. Any service you connect to can see your IP address.</p>
+
+<h2>Google Drive sync</h2>
+<p>If you enable Google Drive sync, Sonata Time stores data in your own Google Drive hidden app-data folder (using the <code>drive.appdata</code> scope). Your backup contents, including settings, alarms, events, notes, and preferences, are encrypted on your device with AES-256-GCM (with keys derived using Argon2id) before upload. Your encryption password is not sent to us.</p>
+<p>To show your synced devices, the sync file also holds an <strong>unencrypted</strong> list of device names, platforms, device identifiers (on Android, based on the Android ID), and sync status and times. An optional password hint is also stored unencrypted, so do not put your password in it. SonataTech cannot access the files in your Google Drive.</p>
+
+<h2>Android device backup (optional)</h2>
+<p>If you turn on the device backup option, an unencrypted copy of your settings can be included in Android's backup or device transfer, which is handled by your device or backup provider.</p>
+
+<h2>Data we do not collect</h2>
 <ul>
 <li>We do not use advertising or ad tracking</li>
 <li>We do not use third-party analytics or telemetry services</li>
-<li>We do not create SonataTech user accounts or store your personal data on SonataTech servers</li>
+<li>We do not create SonataTech user accounts for the app</li>
 <li>We do not sell your data</li>
 </ul>
 
-<h2>How we use your data</h2>
-<p>We use data solely to provide Sonata Time's features: displaying time and calendars, scheduling alarms and timers, showing optional local weather and solar times, calibrating optional atomic timekeeping, and syncing your encrypted settings across your devices via your own Google Drive.</p>
-
 <h2>Third-party services</h2>
-<p>We do not sell, share, or transfer your personal data to third parties for marketing or tracking. Depending on the optional features you use, the app interacts only with:</p>
+<p>We do not sell or share your personal data with third parties for marketing or tracking. Depending on the features you use, the app or our server interacts with:</p>
 <ul>
-<li><strong>Google Drive &amp; Google Sign-In</strong> (optional) — To authenticate your Google account and store encrypted backups in your own Google Drive app-data folder.</li>
-<li><strong>Open-Meteo</strong> (optional) — Receives approximate latitude/longitude when you use weather, air quality, or solar features.</li>
-<li><strong>U.S. National Weather Service (weather.gov)</strong> (optional) — Receives approximate latitude/longitude for U.S. locations to check active weather alerts.</li>
-<li><strong>Time servers</strong> (optional) — Used when Atomic Timekeeping is enabled to measure clock offset; no personal data is sent.</li>
+<li><strong>Google Drive &amp; Google Sign-In</strong> — Account sign-in and storage of your sync data.</li>
+<li><strong>Open-Meteo</strong> — Receives approximate coordinates for weather, air quality, and solar features, and the text you type when searching for a city.</li>
+<li><strong>OpenStreetMap Nominatim</strong> — Receives approximate coordinates to look up the name of your location.</li>
+<li><strong>U.S. National Weather Service (weather.gov)</strong> — Receives approximate coordinates for U.S. locations to check weather alerts.</li>
+<li><strong>NPR and CNBC</strong> — Provide news headlines.</li>
+<li><strong>Time servers (such as Cloudflare and timeapi.io)</strong> — Used by Atomic Timekeeping to measure clock offset.</li>
 </ul>
 
 <h2>Google API services</h2>
@@ -54,13 +63,11 @@
 
 <h2>Data retention and deletion</h2>
 <ul>
-<li><strong>Local data:</strong> Uninstall the app (or clear browser site data on the web version) to remove all locally stored data.</li>
-<li><strong>Google Drive backup:</strong> Delete your sync data from inside the app's Backup &amp; Sync menu, or in Google Drive under <em>Settings &rarr; Manage apps &rarr; Sonata Time &rarr; Options &rarr; Delete hidden app data</em>.</li>
-<li><strong>Google account access:</strong> Revoke Sonata Time's access at any time from your <a href="https://myaccount.google.com/permissions">Google account permissions page</a>.</li>
+<li><strong>Local data:</strong> Uninstall the app or clear its storage (or clear browser site data on the web version). Copies in device backups or files you exported must be deleted separately.</li>
+<li><strong>Google Drive data:</strong> Delete your sync data from inside the app's Backup &amp; Sync menu, or in Google Drive under <em>Settings &rarr; Manage apps &rarr; Sonata Time &rarr; Options &rarr; Delete hidden app data</em>.</li>
+<li><strong>Google account access:</strong> Revoke access at any time from your <a href="https://myaccount.google.com/permissions">Google account permissions page</a>.</li>
+<li><strong>Support emails:</strong> We keep them as long as needed to help you. To request deletion, write to <a href="mailto:legal@sonatatech.net">legal@sonatatech.net</a>.</li>
 </ul>
-
-<h2>Security</h2>
-<p>Google Drive backups are encrypted client-side with AES-256-GCM before upload. Your encryption password never leaves your device.</p>
 
 <h2>Children's privacy</h2>
 <p>This app is not directed at children under 13 and does not knowingly collect personal data from children.</p>
