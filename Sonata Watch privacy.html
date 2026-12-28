@@ -8,7 +8,7 @@
 </head>
 <body>
 <h1>Privacy Policy — Sonata Watch</h1>
-<p><em>Last updated: December 20, 2026</em></p>
+<p><em>Last updated: December 28, 2026</em></p>
 
 <h2>Who we are</h2>
 <p>Sonata Watch is developed by SonataTech. Questions? Contact us at <a href="mailto:legal@sonatatech.net">legal@sonatatech.net</a>.</p>
@@ -22,9 +22,12 @@
 
 <h3>Watch pairing and preferences</h3>
 <ul>
-<li><strong>Watch connection data</strong> — Your watch's Bluetooth identifier, time-zone and mode preferences, and background monitor settings are stored locally on your device so Sonata Watch can reconnect and maintain watch hands and dial faces.</li>
+<li><strong>Watch connection data</strong> — Your watch's Bluetooth identifier and serial number, time-zone and mode preferences, and background monitor settings are stored locally on your device so Sonata Watch can reconnect and maintain watch hands and dial faces.</li>
 <li><strong>Watch owner key</strong> — Stored solely on your device in Android Keystore-backed encrypted storage. It is never transmitted to SonataTech, never written to diagnostic logs, and excluded from cloud backups.</li>
 </ul>
+
+<h3>Skagen account sign-in (optional)</h3>
+<p>To get your watch's owner key, you can sign in to your Skagen account inside Sonata Watch. Your email and password are sent over an encrypted (HTTPS) connection directly to Skagen's service, not to SonataTech. Sonata Watch then retrieves your account's watch list and the owner key for your watch. It does not save your email, password, or temporary sign-in token; only the owner key is saved, encrypted, on your device. Your phone's password manager may separately offer to save your sign-in details. Skagen handles your account information under its own privacy policy.</p>
 
 <h3>Photos you select (optional)</h3>
 <p>If you choose a custom watch-face picture using Android's system photo picker, Sonata Watch crops and converts the selected image on-device into a private grayscale watch raster. The app does not request camera access or scan your photo library.</p>
@@ -42,27 +45,33 @@
 <h3>User-initiated exports and diagnostics (optional)</h3>
 <p>If you explicitly choose to export Personal Records or share diagnostic reports, Sonata Watch prepares the file locally and hands it to Android's system share sheet so you control where it goes. Watch owner keys are never included in exported diagnostics.</p>
 
+<h3>Contacting support (optional)</h3>
+<p>Tapping Contact opens a draft email to <a href="mailto:support@sonatatech.net">support@sonatatech.net</a> in your email app. It is pre-filled with the app version, phone manufacturer and model, and Android version. You can edit or delete these details, and nothing is sent unless you send it. If you email us, we receive your email address, your message, and anything you include or attach. We use this only to respond and troubleshoot, keep it only as long as needed for that, and will delete it on request at <a href="mailto:legal@sonatatech.net">legal@sonatatech.net</a>.</p>
+
 <h3>Data we do not collect</h3>
 <ul>
 <li>We do not use advertising or ad tracking</li>
 <li>We do not use third-party analytics, crash reporting, or telemetry services</li>
-<li>We do not create SonataTech user accounts or store your personal or health data on SonataTech servers</li>
+<li>We do not create SonataTech user accounts or store your health or watch data on SonataTech servers (if you email us, see Contacting support)</li>
 <li>We do not sell your data</li>
 </ul>
 
 <h2>How we use your data</h2>
-<p>Data is processed solely on your device to provide Sonata Watch's features: connecting to your watch, synchronizing watch hands and dial pictures, displaying heart-rate and step history, calculating wellness metrics and Personal Records, and supporting optional Android device backup and transfer.</p>
+<p>App data is processed on your device to provide Sonata Watch's features: connecting to your watch, synchronizing watch hands and dial pictures, displaying heart-rate and step history, calculating wellness metrics and Personal Records, and supporting optional Android device backup and transfer. Information used for Skagen sign-in or sent in a support email is handled as described above.</p>
 
 <h2>Third-party services</h2>
 <p>We do not sell, share, or transfer your personal data to third parties for marketing or tracking. Depending on your Android settings and actions you initiate, the app interacts only with:</p>
 <ul>
 <li><strong>Android Backup &amp; Device Transfer</strong> (optional, controlled by your Android OS settings) — Eligible local app data (settings, health history, Personal Records, and custom watch pictures) may be backed up by Android. Sonata Watch requires client-side encryption for Android cloud backups and excludes your encrypted watch owner key and diagnostic logs.</li>
-<li><strong>External apps and links you open</strong> (optional) — Tapping the clock shortcut to open Sonata Time or tapping a music link you entered in Personal Records opens the corresponding app or link through Android.</li>
+<li><strong>Skagen</strong> (optional) — Signing in sends your account details to Skagen as described above.</li>
+<li><strong>Email</strong> (optional) — Your email app and email providers handle any support message you choose to send.</li>
+<li><strong>External apps and links you open</strong> (optional) — Examples include Sonata Time, the Skagen app and password-reset page, the SonataTech website, these Terms and Privacy pages (hosted on GitHub), and music links you entered in Personal Records. Those apps and sites have their own privacy practices.</li>
 </ul>
 
 <h2>Data retention and deletion</h2>
 <ul>
 <li><strong>Local data:</strong> Uninstall Sonata Watch or clear its storage in Android <em>Settings &rarr; Apps &rarr; Sonata Watch &rarr; Storage</em> to remove all locally stored data.</li>
+<li><strong>Support emails:</strong> Ask us to delete them at <a href="mailto:legal@sonatatech.net">legal@sonatatech.net</a>.</li>
 <li><strong>Android cloud backup:</strong> Manage or delete backed-up app data at any time in your Android device's Google Backup settings.</li>
 </ul>
 
